@@ -18,7 +18,8 @@
 ![Open module settings](https://i.stack.imgur.com/DOoXM.png)
 
 ### Fifth stage 
-    Keep the app's module selected and click on the Dependencies pane to add the new module as a dependency.
+    Keep the app's module selected and click on the Dependencies pane 
+    to add the new module as a dependency.
 ![Open module settings](https://i.stack.imgur.com/OjTOp.png)
 
 ### Sixth stage 
