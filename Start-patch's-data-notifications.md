@@ -1,1 +1,1 @@
-* 
+When the scan return a list of Bluetooth devices connected to your phone or tablet, you can ask to the patch that’s it start the data notifications. This notifications will return the patch’s sensor values like temperature, activity, or battery value. 
