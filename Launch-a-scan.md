@@ -2,7 +2,7 @@ After creating connection and start it, you can launch a scan of eTact located a
 
 * Start scan:
 
-     myBluetoothConnection.searchEtactDevice();
+     `myBluetoothConnection.searchEtactDevice();`
 
 
 * Retrieving the scan result:
