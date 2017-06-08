@@ -1,1 +1,18 @@
-* 1. 
+After creating connection and start it, you can launch a scan of eTact located around the phone or tablet.
+
+* Start scan:
+
+     myBluetoothConnection.searchEtactDevice();
+
+
+* Retrieving the scan result:
+
+When the scan finished the method `scanFinish()` is called and you can retrieved all the eTact patch whith the method `getConnectedPatchs()` of your connection.
+
+    @Override
+
+    public void scanFinish() {
+
+        ArrayList<BluetoothDevice> devices = (ArrayList<BluetoothDevice>) myBluetoothConnection.getConnectedPatchs();
+
+    }
