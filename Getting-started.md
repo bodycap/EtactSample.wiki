@@ -1,4 +1,5 @@
 # Import the library 
+/!\ **You must import both library "bluetoothetact" and "permissions"**
 
 
 ### First stage
