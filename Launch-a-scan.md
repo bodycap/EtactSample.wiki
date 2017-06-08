@@ -7,7 +7,7 @@ After creating connection and start it, you can launch a scan of eTact located a
 
 * Retrieving the scan result:
 
-When the scan finished the method `scanFinish()` is called and you can retrieved all the eTact patch whith the method `getConnectedPatchs()` of your connection.
+When the scan is finished the method `scanFinish()` is called and you can retrieved all the eTact patch whith the method `getConnectedPatchs()` of your connection.
 
     @Override
 
