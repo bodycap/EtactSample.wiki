@@ -1,4 +1,4 @@
-When the scan return a list of Bluetooth devices connected to your phone or tablet, you can ask to the patch that’s it start the data notifications. This notifications will return the patch’s sensor values like temperature, activity, or battery value. 
+When the scan returns a list of Bluetooth devices connected to your phone or tablet, you can ask to the patch to start the data notifications. This notifications will return the patch sensor values like temperature, activity, or battery value. 
 
 * Start notifications:
 
@@ -6,7 +6,7 @@ When the scan return a list of Bluetooth devices connected to your phone or tabl
 
 * Recover datas:
 
-All the patch’s sensor values will arrive in the method `patchDatasReceived`
+All the patch sensor values arrive in the method `patchDatasReceived`
 
      @Override
      public void patchDatasReceived(String macAddress, float battery, float temperature, float xAxis, float yAxis,float zAxis, float activity) {
