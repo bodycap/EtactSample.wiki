@@ -1,4 +1,4 @@
-In a first place, you must declare a variable of type EtactServiceConnection like this: 
+First, you must declare a variable of type EtactServiceConnection like the next example: 
 
 
 `private EtactServiceConnection myBluetoothConnection ;` 
@@ -24,7 +24,7 @@ After this, on the onCreate method, you must instantiate this connection:
     }
 
 
-On the onResume method you must start the connection:
+In the onResume method you must start the connection:
 
     @Override
 
@@ -40,7 +40,7 @@ On the onResume method you must start the connection:
 
 
 
-And stop it on the onPause:
+And stop it in the onPause:
 
     @Override
 
