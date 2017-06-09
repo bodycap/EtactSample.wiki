@@ -1,4 +1,4 @@
-After creating connection and start it, you can launch a scan of eTact located around the phone or tablet.
+After the creation and the start of the BLE Connection, you can launch a scan of eTact located around the phone or tablet.
 
 * Start scan:
 
