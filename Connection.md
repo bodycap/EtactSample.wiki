@@ -1,3 +1,4 @@
+## Launch a scan
 After the creation and the start of the BLE Connection, you can launch a scan of eTact located around the phone or tablet.
 
 * Start scan:
@@ -16,3 +17,6 @@ When the scan is finished the method `scanFinish()` is called and you can retrie
         ArrayList<BluetoothDevice> devices = (ArrayList<BluetoothDevice>) myBluetoothConnection.getConnectedPatchs();
 
     }
+
+
+## Connection to a patch with the mac address
