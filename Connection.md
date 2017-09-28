@@ -1,9 +1,8 @@
-You have two options: 
-1. run a scan to retrieve the patch paired with the phone 
-2. connect directly to a patch with its mac address
+After the creation and the start of the BLE Connection, you have two options: 
+1. Run a scan to retrieve the patch paired with the phone 
+2. Connect directly to a patch with its mac address
 
 ## Launch a scan
-After the creation and the start of the BLE Connection, you can launch a scan of eTact located around the phone or tablet.
 
 * Start scan:
 
@@ -24,3 +23,6 @@ When the scan is finished the method `scanFinish()` is called and you can retrie
 
 
 ## Connection to a patch with the mac address
+* Just call the function:
+Replace the X with the mac address
+    myBluetoothConnection.connectToEtact("XX:XX:XX:XX:XX:XX");
