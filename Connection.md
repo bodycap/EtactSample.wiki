@@ -1,3 +1,7 @@
+You have two options: 
+1. run a scan to retrieve the patch paired with the phone 
+2. connect directly to a patch with its mac address
+
 ## Launch a scan
 After the creation and the start of the BLE Connection, you can launch a scan of eTact located around the phone or tablet.
 
